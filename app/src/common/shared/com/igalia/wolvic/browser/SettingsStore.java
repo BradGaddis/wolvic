@@ -103,7 +103,7 @@ public class SettingsStore {
     public final static boolean UI_HARDWARE_ACCELERATION_DEFAULT_MAGIC_LEAP_2 = false;
     public final static boolean PERFORMANCE_MONITOR_DEFAULT = true;
     public final static boolean DRM_PLAYBACK_DEFAULT = false;
-    public final static int TRACKING_DEFAULT = WContentBlocking.EtpLevel.DEFAULT;
+    public final static int TRACKING_DEFAULT = WContentBlocking.EtpLevel.STRICT;
     public final static boolean NOTIFICATIONS_DEFAULT = true;
     public final static float WINDOW_DISTANCE_DEFAULT = BuildConfig.DEFAULT_WINDOW_DISTANCE;
     public final static int UA_MODE_DEFAULT = WSessionSettings.USER_AGENT_MODE_VR;
@@ -186,17 +186,17 @@ public class SettingsStore {
     public final static int DOWNLOADS_SORTING_ORDER_DEFAULT = SortingContextMenuWidget.SORT_DATE_DESC;
     public final static boolean AUTOCOMPLETE_ENABLED = true;
     public final static boolean WEBGL_OUT_OF_PROCESS = false;
-    public final static boolean LOCAL_ADDON_ALLOWED = false;
+    public final static boolean LOCAL_ADDON_ALLOWED = true;
     public final static int PREFS_LAST_RESET_VERSION_CODE = 0;
     public final static boolean PASSWORDS_ENCRYPTION_KEY_GENERATED = false;
     public final static boolean AUTOFILL_ENABLED = true;
     public final static boolean LOGIN_AUTOCOMPLETE_ENABLED = true;
-    public final static String SEARCH_ENGINE_DEFAULT = "";
+    public final static String SEARCH_ENGINE_DEFAULT = "ddg";
     public final static @WidgetManagerDelegate.PointerMode int POINTER_MODE_DEFAULT = WidgetManagerDelegate.TRACKED_POINTER;
 
-    // Enable telemetry by default (opt-out).
+    // Privacy hardening: telemetry is opt-in, not opt-out.
     public final static boolean CRASH_REPORTING_DEFAULT = false;
-    public final static boolean TELEMETRY_DEFAULT = true;
+    public final static boolean TELEMETRY_DEFAULT = false;
 
     private @ScrollDirection int mCachedScrollDirection = SCROLL_DIRECTION_INVALID;
 
